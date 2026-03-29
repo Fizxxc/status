@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  @apply bg-white text-slate-900 transition-colors duration-300 dark:bg-slate-950 dark:text-slate-100;
+  background-image:
+    radial-gradient(circle at top, rgba(36, 180, 102, 0.12), transparent 35%),
+    radial-gradient(circle at bottom right, rgba(36, 180, 102, 0.08), transparent 25%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.card-glass {
+  @apply border border-brand-100/80 bg-white/90 backdrop-blur-xl dark:border-brand-900/60 dark:bg-slate-900/85;
+}
+
+.status-dot {
+  @apply inline-flex h-3 w-3 rounded-full;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
